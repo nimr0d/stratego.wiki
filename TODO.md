@@ -1,6 +1,6 @@
 TODO List:
 
-2. Refactor Piece, to use `enum` rather than `#define`
+2. Change test cases to work with "defeats()"
 
 3. Make `move` method in `Board`
 
