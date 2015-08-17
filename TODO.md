@@ -4,4 +4,4 @@ TODO List:
 
 2. Refactor Piece, to use `enum` rather than `#define`
 
-3. Bring back 'Player' as a `typedef`
+3. Bring back `Player` as a `typedef`
