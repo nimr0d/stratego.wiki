@@ -10,8 +10,6 @@ TODO List:
 
 8.  Improve the Makefile to put stuff in build folder
 
-10. Merge the code with Nimrod's
-
 11. Start testing the new stuff.
 
 12. Implement HumanPlayer
