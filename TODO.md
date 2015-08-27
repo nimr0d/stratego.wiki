@@ -13,5 +13,3 @@ TODO List:
 11. Start testing the new stuff.
 
 12. Implement HumanPlayer
-
-13. Change Player -> PlayerNumber, and Participent -> Player
